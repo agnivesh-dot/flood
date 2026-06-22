@@ -25,7 +25,7 @@ async function loadZones() {
 
   const response = await fetch(
 
-    "http://localhost:5000/api/zones"
+   "https://flood-g55l.onrender.com/api/zones"
 
   );
 
@@ -143,7 +143,7 @@ async function checkRisk(lat, lng) {
 
   const response = await fetch(
 
-    "http://localhost:5000/api/check-location",
+    "https://flood-g55l.onrender.com/api/check-location",
 
     {
 
