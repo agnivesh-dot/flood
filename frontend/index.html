@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Flood Risk Checker</title>
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Kerala Flood Risk Checker</h1>
+
+<div class="controls">
+
+<input
+id="searchBox"
+placeholder="Search location">
+
+<button onclick="searchLocation()">
+Search
+</button>
+
+<button onclick="checkLocation()">
+Check My Location
+</button>
+
+</div>
+
+<div id="map"></div>
+
+<div id="result"></div>
+
+</div>
+
+<script src=
+"https://unpkg.com/leaflet/dist/leaflet.js">
+</script>
+
+<script src="app.js"></script>
+
+</body>
+</html>
